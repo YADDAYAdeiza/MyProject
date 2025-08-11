@@ -1,0 +1,15 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/yadei/Documents/Unreal Projects/MyProject/Content/FirstPerson/Maps/FirstPersonMap.umap",
+				"C:/Users/yadei/Documents/Unreal Projects/MyProject/Content/CompWidget.uasset",
+				"C:/Users/yadei/Documents/Unreal Projects/MyProject/Content/conical_Flask.uasset",
+				"C:/Users/yadei/Documents/Unreal Projects/MyProject/Content/MainHud1.uasset"
+			]
+		}
+	]
+}
